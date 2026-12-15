@@ -70,7 +70,7 @@ class Notifications() {
         )
 
         val notification = NotificationCompat.Builder(context, DEFAULT)
-            .setContentTitle("Sleep Timer")
+            .setContentTitle("Screen Off Timer")
             .setOnlyAlertOnce(true)
             .setContentText("Sleep in ${String.format("%02d:%02d", time / 60, time % 60)}")
             .setSmallIcon(R.drawable.ic_stat_sleep_timer)
