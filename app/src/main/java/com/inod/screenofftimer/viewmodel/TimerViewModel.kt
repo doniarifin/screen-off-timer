@@ -176,14 +176,12 @@ class TimerViewModel(
         accessibility = value
         state["accessibility"] = value
         Prefs.saveAccessibility(context, value)
-        updateLockScreen(isLockScreen && (accessibility || deviceAdmin))
     }
 
     fun updateDeviceAdmin(value: Boolean) {
         deviceAdmin = value
         state["device_admin"] = value
         Prefs.saveDeviceAdmin(context, value)
-        updateLockScreen(isLockScreen && (accessibility || deviceAdmin))
     }
 
     fun updateLockScreen(value: Boolean) {
